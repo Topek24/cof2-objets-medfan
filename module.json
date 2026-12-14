@@ -1,8 +1,8 @@
 {
   "id": "cof2-objets-medfan",
   "title": "COF2 — Objets médiévaux-fantastiques",
-  "description": "928 objets pour COF2. Fiches en français, équipement, butin, artisanat et alchimie. Mise à jour sélective du catalogue du monde.",
-  "version": "3.1.2",
+  "description": "1 000 objets pour COF2. Fiches en français, équipement, butin, artisanat et alchimie. Mise à jour sélective du catalogue du monde.",
+  "version": "3.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -13,7 +13,7 @@
     }
   ],
   "esmodules": [
-    "scripts/importer312.js"
+    "scripts/importer320.js"
   ],
   "relationships": {
     "systems": [
@@ -29,5 +29,5 @@
   },
   "url": "https://github.com/Topek24/cof2-objets-medfan",
   "manifest": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/module.json",
-  "download": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/cof2-objets-medfan-v3.1.2.zip"
+  "download": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/cof2-objets-medfan-v3.2.0.zip"
 }
