@@ -14,4 +14,4 @@ Sauvegardez votre monde avant activation. Au premier lancement par le MJ, le mod
 
 Les 80 récoltes de la catégorie Cueillette ont des propriétés narratives laissées au MJ. Les valeurs sont des propositions maison.
 
-La version 3.1.1 actualise les chemins des illustrations. Migration testée en simulation, affichage à confirmer en jeu.
+La version 3.1.2 conserve une seule copie des 928 illustrations et redirige les anciens chemins. Migration testée en simulation, affichage à confirmer en jeu.
