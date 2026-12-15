@@ -2,7 +2,7 @@
   "id": "cof2-objets-medfan",
   "title": "COF2 — Objets médiévaux-fantastiques",
   "description": "1 000 objets illustrés pour COF2 dans neuf compendiums. Aucun import automatique.",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -26,7 +26,7 @@
   },
   "url": "https://github.com/Topek24/cof2-objets-medfan",
   "manifest": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/module.json",
-  "download": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/cof2-objets-medfan-v4.0.0.zip",
+  "download": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/cof2-objets-medfan-v4.0.1.zip",
   "packs": [
     {
       "name": "materiaux-d-artisanat",
