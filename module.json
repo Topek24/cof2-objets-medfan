@@ -1,8 +1,8 @@
 {
   "id": "cof2-objets-medfan",
   "title": "COF2 — Objets médiévaux-fantastiques",
-  "description": "1 000 objets pour COF2. Fiches en français, équipement, butin, artisanat et alchimie. Mise à jour sélective du catalogue du monde.",
-  "version": "3.3.0",
+  "description": "1 000 objets illustrés pour COF2 dans neuf compendiums. Aucun import automatique.",
+  "version": "4.0.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -11,9 +11,6 @@
     {
       "name": "Topek24"
     }
-  ],
-  "esmodules": [
-    "scripts/importer330.js"
   ],
   "relationships": {
     "systems": [
@@ -29,5 +26,124 @@
   },
   "url": "https://github.com/Topek24/cof2-objets-medfan",
   "manifest": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/module.json",
-  "download": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/cof2-objets-medfan-v3.3.0.zip"
+  "download": "https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/cof2-objets-medfan-v4.0.0.zip",
+  "packs": [
+    {
+      "name": "materiaux-d-artisanat",
+      "label": "Matériaux d'artisanat",
+      "path": "packs/materiaux-d-artisanat",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cuisine-et-provisions",
+      "label": "Cuisine et provisions",
+      "path": "packs/cuisine-et-provisions",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipement-et-outils",
+      "label": "Équipement et outils",
+      "path": "packs/equipement-et-outils",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "livres-et-instruments",
+      "label": "Livres et instruments",
+      "path": "packs/livres-et-instruments",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "alchimie",
+      "label": "Alchimie",
+      "path": "packs/alchimie",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cueillette-et-herboristerie",
+      "label": "Cueillette et herboristerie",
+      "path": "packs/cueillette-et-herboristerie",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tresors-et-butin",
+      "label": "Trésors et butin",
+      "path": "packs/tresors-et-butin",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armes",
+      "label": "Armes",
+      "path": "packs/armes",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "protections",
+      "label": "Protections",
+      "path": "packs/protections",
+      "type": "Item",
+      "system": "co2",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Objets médiévaux-fantastiques",
+      "sorting": "a",
+      "packs": [
+        "materiaux-d-artisanat",
+        "cuisine-et-provisions",
+        "equipement-et-outils",
+        "livres-et-instruments",
+        "alchimie",
+        "cueillette-et-herboristerie",
+        "tresors-et-butin",
+        "armes",
+        "protections"
+      ],
+      "folders": []
+    }
+  ]
 }

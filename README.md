@@ -1,27 +1,29 @@
-# COF2 — Objets médiévaux-fantastiques
+# COF2 — Objets médiévaux-fantastiques · 4.0.0
 
-Module communautaire en français pour Foundry VTT 14 et Chroniques Oubliées Fantasy 2 (co2 ≥ 2.3.5).
+Module communautaire en français pour Foundry VTT 14 et Chroniques Oubliées Fantasy 2 (co2 à partir de 2.3.5).
 
-## Installation
+## Installation et mise à jour
 
-Dans les modules complémentaires de Foundry, choisissez « Installer un module » et collez cette URL dans le champ du manifeste.
+Sauvegardez le monde avant toute mise à jour. Dans « Installer un module », collez cette adresse dans le champ du manifeste.
 
 ```
 https://raw.githubusercontent.com/Topek24/cof2-objets-medfan/main/module.json
 ```
 
-Sauvegardez votre monde avant activation. Au premier lancement par le MJ, le module crée directement 1 000 fiches dans le répertoire des objets du monde. Ces fiches restent dans le monde après désactivation du module.
+Activez le module et ouvrez l’onglet Compendiums en tant que MJ. Dépliez « Objets médiévaux-fantastiques ». Glissez uniquement les fiches utiles vers un personnage ou le répertoire des objets. Les copies restent indépendantes du catalogue lors des mises à jour.
 
-Les 80 récoltes de la catégorie Cueillette ont des propriétés narratives laissées au MJ. Les valeurs sont des propositions maison.
+## Catalogue
 
-## Version 3.3.0
+1 000 objets illustrés, 9 compendiums et 49 sous-dossiers. Les 83 objets épiques portent un halo rouge. Les valeurs sont des propositions maison. Les pouvoirs spéciaux se résolvent avec le MJ et leur utilisation se suit manuellement.
 
-Nouveau classement en 9 dossiers, chacun divisé en sous-dossiers : Armes, Protections, Alchimie, Cueillette et herboristerie, Matériaux d'artisanat, Cuisine et provisions, Équipement et outils, Livres et instruments, Trésors et butin. Les pièces épiques sont rangées avec les objets de leur type. Elles restent reconnaissables à leur rareté unique et à leur halo rouge.
+## Passage depuis la version 3
 
-Dans un monde existant, la mise à jour déplace les fiches du module vers les nouveaux dossiers. Les fiches que le MJ a rangées dans un dossier à lui ne bougent pas. Les anciens dossiers sont supprimés une fois vides. Le contenu des fiches n'est pas modifié.
+Aucun import, déplacement ou nettoyage automatique. Les fiches existantes et leurs images sont conservées. Gardez le module installé pour que les liens vers ses illustrations restent valides.
 
-## Version 3.2.0
+### Nettoyage facultatif pour le MJ
 
-72 nouvelles pièces uniques. Le catalogue contient désormais 83 objets à halo rouge. Les pouvoirs sont des règles maison à résoudre avec le MJ, une fois par jour et par objet. Le suivi des utilisations est manuel. Les jets des 18 armes comprennent déjà le bonus de +3.
+Sur une copie du monde, créez une macro de type Script et copiez le contenu du fichier Nettoyage-MJ.txt situé à la racine du module. Exécutez-la, vérifiez la liste et cochez uniquement les anciennes fiches inutilisées. Une confirmation est demandée avant suppression définitive. Les références à des fiches supprimées dans les journaux, tables ou macros peuvent devenir invalides.
 
-Depuis la version 3.1.2, seules les nouveautés sont importées. Tests effectués en simulation. Vérifiez le rendu dans un monde de test avant de lancer une campagne.
+La sélection est volontairement restrictive. Elle vise les fiches intactes du monde créées par la 3.3.0 dans leur dossier initial. Les fiches modifiées, les anciennes versions dont le classement diffère et les fiches aux permissions personnalisées peuvent rester à trier manuellement. Aucun inventaire de personnage ni dossier n’est supprimé.
+
+Version vérifiée hors jeu par relecture des bases. Testez dans Foundry avant utilisation en campagne.
